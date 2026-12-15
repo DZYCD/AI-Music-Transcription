@@ -1,0 +1,15 @@
+*.html binary
+*.mp3 binary
+*.pdf binary
+*.mid binary
+*.zip binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.csv -text
+*.musicxml -text
+*.txt -text
+*.json text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.md text eol=lf
