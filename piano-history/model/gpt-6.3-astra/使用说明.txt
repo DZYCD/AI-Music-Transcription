@@ -1,0 +1,28 @@
+﻿Piano History  ·  Sakuzyo / 削除
+三轨对比与双谱跟随
+
+用新版 Chrome 或 Edge 打开 Piano-History-Trio.html 即可离线使用。音频和谱页都已内嵌。
+
+1　原曲录音
+2　独立听写版
+3　削除钢琴谱的识谱回放
+
+按数字键或点击“只听”可在同一位置切换。点轨道名可叠听任意组合，滑杆分别调节响度。空格控制播放，O 键开关原曲。上方“上下”“并排”“听写谱”“原谱”可切换布局。点击任何一份谱的小节，两份谱会一起定位。切到“细分段落”后可以循环练习更短的乐句。
+
+两份谱独立计数。听写版有 323 小节，包含弦乐等声部的钢琴化改编。削除原谱有 481 小节，是原作的钢琴声部。为方便对照，播放器里的原谱页码按印刷页码显示，不含封面。
+
+原谱回放是根据公开 PDF 识别并用钢琴采样合成的学习参考。与官方录音分轨或作者发布的 MIDI 有别。节奏依原曲录音分段对齐，自由速度、滑奏、装饰音、力度、踏板、音色及跨谱表处存在近似。原谱第 380–395 小节的节奏斜线依照和弦标记补配，原谱中的休止保留。以原版 PDF 为准。
+
+本包附原谱 PDF、原谱解析 MIDI 和合成试听，另附听写版原有的谱面、MIDI、MusicXML 和钢琴试听。听写版的音符、分章和演奏数据未因读取官方谱而修改。
+
+原曲与作曲署名
+Sakuzyo / 削除　《Piano History》　Diverse System《AD:PIANO X》
+https://diversesystem.bandcamp.com/track/piano-history
+https://sakuzyo.com/Piano_History_Piano_A4.pdf
+https://x.com/sakuzyo_skz/status/2047259718071320909
+
+钢琴采样
+Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0
+https://archive.org/details/SalamanderGrandPianoV3
+https://creativecommons.org/licenses/by/3.0/
+Samples pitch-shifted, enveloped, mixed and reverberated.
